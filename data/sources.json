@@ -1,7 +1,7 @@
 {
   "_설명": "코퍼스에 넣을 문서 목록. 본문은 저작물이라 저장소에 없고, scripts/build_corpus.py가 로컬 원본에서 읽어 data/corpus.json을 만든다.",
   "roots": {
-    "netflix": "~/Documents/subtitle-tc-generator-project/subtitle-help-agent/sources/raw",
+    "netflix": "~/Documents/subtitle-tc-generator-project/_보관-2026-12-02/subtitle-help-agent/sources/raw",
     "worker": "~/Documents/subtitle-tc-generator-project/subtitle-tc-generator/rules/private/sources/작업자-자료",
     "subs": "~/Documents/subtitle-tc-generator-project/subtitle-tc-generator/학습한 TC 및 자막 모음",
     "mkv": "D:/",
